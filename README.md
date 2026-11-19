@@ -66,10 +66,6 @@ AI-powered incident correlation and self-healing infrastructure automation platf
   <img src="https://www.gitskins.com/api/section/highlights?username=itsmageshwaran&theme=github-dark&mode=dark" alt="GitHub Trophies" />
 </p>
 
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=itsmageshwaran&theme=github-dark&mode=dark" alt="GitHub Activity Graph" />
-</p>
-
 ---
 
 ## 🛠️ Languages & Tools
