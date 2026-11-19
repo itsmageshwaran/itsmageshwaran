@@ -169,12 +169,6 @@ CGPA: 9.5
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=itsmageshwaran&theme=github-dark&mode=dark&style=snake" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=itsmageshwaran&theme=github-dark&mode=dark&style=snake" />
-  <img alt="GitHub Contribution Snake" src="https://www.gitskins.com/api/section/heatmap?username=itsmageshwaran&theme=github-dark&mode=dark&style=snake" />
-</picture>
-
 <p align="center">
   <sub>✨ Mageshwaran T | AI Developer | Full Stack Engineer ✨</sub>
 </p>
