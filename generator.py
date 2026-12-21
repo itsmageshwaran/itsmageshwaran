@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 import re, hashlib, random, urllib.request, io
 from PIL import Image
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "assets"
+OUT = ROOT / "assets" / "transit-v2"
 USER = "itsmageshwaran"
 NAME = "Mageshwaran T"
 AVATAR = "https://avatars.githubusercontent.com/u/180925799?v=4&s=96"
@@ -114,10 +114,10 @@ def card(mode,i,p):
  body+=rect(0,148,417,48,bg)+line(12,148,405,148,border,"4 3")+rect(18,167,6,6,color,rx=1)+tx(30,174,stack,11,sub,True)+barcode(315,163,24,15)+tx(400,174,"BOARD ↗",10,ink,True,"end")+"</g>"+path(d,"none",border)
  return svg(417,196,name,body)
 def picture(key,alt,width=None):
- return f'<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/{key}-dark.svg"><img src="./assets/{key}-light.svg" alt="{esc(alt)}" '+(f'width="{width}"' if width else 'height="30"')+'></picture>'
+ return f'<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/transit-v2/{key}-dark.svg"><img src="./assets/transit-v2/{key}-light.svg" alt="{esc(alt)}" '+(f'width="{width}"' if width else 'height="30"')+'></picture>'
 def link(url,content):return f'<a href="{url}">{content}</a>'
 def main():
- OUT.mkdir(exist_ok=True)
+ OUT.mkdir(parents=True, exist_ok=True)
  buttons=[("github","GitHub",f"https://github.com/{USER}"),("linkedin","LinkedIn",f"https://www.linkedin.com/in/{USER}"),("flagship","DSA AI Coach",f"https://github.com/{USER}/DSA-AI-COACH"),("repos",f"{REPOS} public repos",f"https://github.com/{USER}?tab=repositories")]
  for mode in THEMES:
   palette(mode)
@@ -130,9 +130,9 @@ def main():
  for n in range(0,len(PROJECTS),2):
   readme+='<p align="center">'+ "&nbsp;".join(link(f"https://github.com/{USER}/{p[-1]}",picture("card-"+p[0],p[1]+" — "+p[3]+" "+p[4],"49%")) for p in PROJECTS[n:n+2])+'</p>\n'
  readme+=f'\n<p>{picture("sec-activity","Departure log — contributions and streaks","100%")}</p>\n\n'
- readme+="""<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pcb-activity-dark.svg"><img src="./assets/pcb-activity-light.svg" alt="Departure log: real GitHub contribution heatmap, monthly commits and streaks" width="100%"></picture></p>
+ readme+="""<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/transit-v2/pcb-activity-dark.svg"><img src="./assets/transit-v2/pcb-activity-light.svg" alt="Departure log: real GitHub contribution heatmap, monthly commits and streaks" width="100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pcb-snake-dark.svg"><img src="./assets/pcb-snake-light.svg" alt="Animated transit route over the contribution calendar" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/transit-v2/pcb-snake-dark.svg"><img src="./assets/transit-v2/pcb-snake-light.svg" alt="Animated transit route over the contribution calendar" width="100%"></picture></p>
 
 <sub>Activity refreshes daily via the <a href="https://github.com/itsmageshwaran/itsmageshwaran/actions/workflows/pcb-activity.yml">Transit Activity Monitor</a>.</sub>
 

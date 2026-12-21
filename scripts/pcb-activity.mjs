@@ -30,4 +30,4 @@ const c=result.contributionsCollection;const days=Object.fromEntries(c.contribut
 const clauses=monthRanges(today).map(([a,b],i)=>'m'+i+':contributionsCollection(from:"'+(a<first?first:a)+'T00:00:00Z",to:"'+(b===today?now:b+'T23:59:59Z')+'"){totalCommitContributions}');
 const vals=await graph('query($login:String!){user(login:$login){'+clauses.join(' ')+'}}',{login});
 const data={today,days,live:true,commits:c.totalCommitContributions,monthly:clauses.map((_,i)=>vals['m'+i].totalCommitContributions)};
-for(const mode of ['light','dark'])for(const snake of [false,true])writeFileSync('assets/pcb-'+(snake?'snake':'activity')+'-'+mode+'.svg',render(mode,data,snake));
+for(const mode of ['light','dark'])for(const snake of [false,true])writeFileSync('assets/transit-v2/pcb-'+(snake?'snake':'activity')+'-'+mode+'.svg',render(mode,data,snake));
