@@ -119,7 +119,13 @@ def main():
  for n in range(0,len(PROJECTS),2):
   readme+='<p align="center">'+ "&nbsp;".join(link(f"https://github.com/{USER}/{proj[-1]}",picture("card-"+proj[0],proj[1]+" — "+proj[3]+" "+proj[4],"49%")) for proj in PROJECTS[n:n+2])+'</p>\n'
  readme+=f'\n<p>{picture("sec-activity","Clock & commits — skills and activity","100%")}</p>\n\n'
- readme+="""### Engineering profile
+ readme+="""<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pcb-activity-dark.svg"><img src="./assets/pcb-activity-light.svg" alt="PCB activity heatmap, commit graph, and streak figures" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pcb-snake-dark.svg"><img src="./assets/pcb-snake-light.svg" alt="Animated PCB contribution snake" width="100%"></picture></p>
+
+<sub>Activity is refreshed daily by the <a href="https://github.com/itsmageshwaran/itsmageshwaran/actions/workflows/pcb-activity.yml">PCB Activity Monitor</a>. Until the first successful sync, the charts show recent commit records from the four featured repositories (all authors), not account-wide contributions. Streaks are shown only after account-wide data is available.</sub>
+
+### Engineering profile
 
 B.Tech Computer Science & Engineering · AI & Future Technologies  
 SRM University AP · 2024–2028 · CGPA: 9.5

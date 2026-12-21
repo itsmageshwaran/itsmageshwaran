@@ -1,0 +1,416 @@
+{
+  "snapshot": "2026-12-21",
+  "scope": "Four featured repositories · all authors · recent commit records",
+  "records": [
+    {
+      "sha": "9104b66a1ef4c70ff3015bede8a3fc6ffee56416",
+      "date": "2026-11-28",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "91ec843d71189fa437d7c5496b7771b55c07b4df",
+      "date": "2026-11-28",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "304b082af016914d9d5e331b7efc99cdb1e55005",
+      "date": "2026-11-28",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "dbadfa1b092eae0a919be21101d2f97b3aba55b3",
+      "date": "2026-11-28",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "3efd9ac3774d089885746f369e498f44ba8d5b85",
+      "date": "2026-11-28",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "8cac566e0fbe48f2cdb7d7d4863c751fe90251a8",
+      "date": "2026-11-20",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "71566661799d35c5deacd658a817c5af32ce4a47",
+      "date": "2026-10-03",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "71bc2fd9e3f5124e8fccf77499d8b3420d1ae6b8",
+      "date": "2026-10-03",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "521c80d8ba32fe854a10b3896db3cf3d2b178f81",
+      "date": "2026-09-23",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "ac1dc6e367724e653407bdcc2daa244d12a62f40",
+      "date": "2026-09-23",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "403a6ced7fdc94586c97a03a5f0864b9b4240a9a",
+      "date": "2026-09-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "6b57cdb21def8a1167bf2f97d9e8f3a339f4561b",
+      "date": "2026-09-14",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "ddede5c174f1c6a615f8f47f0a38d2d306e0c6f1",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "a0725e32ef4831caf52b3d7accc3ffa00dc5e89d",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "563670220f093ccd97b978a2b6866676c79c95fd",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "1607358e4aec688edac0043601a6933e7f40bc51",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "6021bb7021acbe5655cd7415329a7b68bede2f70",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "bfc4e8fc894f94939c7f15a63c0965248383b5a9",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "f59ae6028e0d796eef65af49eb79ad03ee292d44",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "984745d100f7e634c902e8a708bafd05d7154919",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "8fb8a3031acf65a84a1310d30db72ba02114bbe9",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "7785d04c15ed84f84d368e4392af7eb291c73c66",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "ca4caaeb405d6d0e1e026c9035615478f9645666",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "0bdc8531ca3c45b548dff2400faf47e84da98410",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "06a92eeadd525295baa40446fb71b6ff3c9f8f96",
+      "date": "2026-08-21",
+      "repo": "DSA-AI-COACH"
+    },
+    {
+      "sha": "49cf6c36e8fdc5b1a178645cdb43fbe7dfd5bf73",
+      "date": "2026-11-19",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "0a6f2a6eef00ad4aeba55de3a864a9d3c929acdc",
+      "date": "2026-11-19",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "36e8d85a4b306622d35f77d4295737330e633ab0",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "c89954958bfb21eb39885b08a08d629f26809f27",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "a5148df34386f8d4723116c2971635be2703a1cd",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "e3e19fdeecf9b86d58d2b7ec11c67851e201611f",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "0c593514d133a6572c53229fbac30eae6d2f8c2e",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "2ef4396d76acd82aa8efda69f17c73ac4c52b6e8",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "0a78881b3e03f569f7af9dd11ef12b7d895ddcb0",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "a4ce97e34b993502aeefde0d239674373e353d08",
+      "date": "2026-11-17",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "6be30766ce095438f2b9b9c73e1730512489ea89",
+      "date": "2026-11-11",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "27b741cc2d0b1f8a88ab00c0b0a2540f8cb26cb5",
+      "date": "2026-10-31",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "0fb872737caf8eaf458ad416b7233b9613bd5ba3",
+      "date": "2026-09-06",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "e090d19cb399c08c8a6f1f2a9f9a49152112258d",
+      "date": "2026-09-06",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "3e32ef2dc309d27bfde6e749d5df6dff01a79573",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "bdc3c14a52026bd28eedb0fdbdee624a75c8290b",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "bc9b3ddbe2a139e9cbcf0e8eea596da90d0d0ac6",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "2f5183398f783ddd9754c7bd7a8b512d3cff697d",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "5beb375dd7248120e1281a6e9f8ff5b05eb1739d",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "a8749adc487b9a0ac36be72b5d6b8df87384a95c",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "4797c17e2ed058507374fcba9dd5534b84bea606",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "f1c8a9e870e5dd3e8c132985f5f894caccc40b84",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "d1a5a702e8059e395d93cf1040a2660075cd9572",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "671657f738c48afe54167092b74b62075e97282c",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "0359527ab15ad41dc512dac66029311bc9c6f945",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "729fc225fb049ee919e0accdd4b1ad0905860f1f",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "df198dc6f5549a79fc59406e5387dec945ef8d1e",
+      "date": "2026-09-05",
+      "repo": "OPSPILOT"
+    },
+    {
+      "sha": "ec59e74d129402447d928f841b6db51ec54f17b8",
+      "date": "2026-09-22",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "84ac0c9b1be33df3105c3261f21d8ef0d75bca76",
+      "date": "2026-09-22",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "e251f22dab4661df728eb2b3e72b938abedd49b2",
+      "date": "2026-09-22",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "d6b7b4fab8439d2973171881581b839ce80b095d",
+      "date": "2026-09-22",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "68578cbcfca6cfb8e88e889dfafff756c532e294",
+      "date": "2026-09-22",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "ae525dbb785f23bc1ae270994dfffe91345fca4c",
+      "date": "2026-09-22",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "287e015d7cc10afb24cdea31fc97c6bef840458f",
+      "date": "2026-09-21",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "fdc52539a619dedb150781b917120e02ce3b4cd7",
+      "date": "2026-09-20",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "75031ac36da3001156c3494109732783a512c79c",
+      "date": "2026-09-20",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "17cf8edef60462831976353baa0aac51f678cfd1",
+      "date": "2026-09-20",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "4759846fe2983f3dd83f72f7c8de554bc939aa7a",
+      "date": "2026-09-20",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "363f98f9c7dea3df07eec50dfcac2a8071a22a59",
+      "date": "2026-09-20",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "b7ce4ca201cedcc127e15604e3d715ebd699bc81",
+      "date": "2026-09-16",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "e137c31e200f89fcbc060da894e99bf8658ab153",
+      "date": "2026-09-16",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "26e4f9a65daa3ed423f31dcab6b0eb22dd41ab54",
+      "date": "2026-09-14",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "73bd395c6a81e9453fedec33fd86e5e66420a4f0",
+      "date": "2026-09-13",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "1603b83ae9822de4dbceb8a6337e16538db8cfc2",
+      "date": "2026-09-13",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "decb2ca5f18203e64fe10c68fcbb89c06cdfc457",
+      "date": "2026-09-08",
+      "repo": "SIH_2026"
+    },
+    {
+      "sha": "8f1ce97fdd177b88a7d23081ec4b5fc9749a371c",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "9b0e77a0768a8e34ac9c24c5ee331820143dd8ed",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "e253fee2e8d036684ae330e5c4fb5481447e4303",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "e94c91ce810267c5057490467da4eafe9db30e1a",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "ca60107daf60af2a7666941f99fbba0e351165c2",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "f131524c2a798d8df416329236496e8bf14ef684",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "63b78004eab8f5dd8709eca5997b9846725c5dff",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "ba5fd4a2a24a5be4d25f2dbaedf180559e6f9cd0",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "b59fd15307f74ca2b82b83efef02db2c80482ef0",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "8c8c3998c5d889da4c744c70a14163032588983e",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "1e3033418c57c1b5d42b625ca5aeef3256a6a3b3",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    },
+    {
+      "sha": "57f895123a1f9b0df714e3b28a605f62426dbec5",
+      "date": "2026-11-05",
+      "repo": "TopperMind-Teach-Back-Arena"
+    }
+  ]
+}
